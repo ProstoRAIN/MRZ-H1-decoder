@@ -1,0 +1,5 @@
+callsign=Meteo-Win
+upload_station=true
+station_lat=56.700000
+station_lon=43.909990
+station_alt=50.0
